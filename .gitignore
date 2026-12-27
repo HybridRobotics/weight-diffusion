@@ -1,0 +1,19 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Data, checkpoints and run outputs (never committed)
+data/
+outputs/
+wandb/
+*.pt
+*.pth
+*.log
